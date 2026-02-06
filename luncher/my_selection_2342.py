@@ -1,0 +1,302 @@
+import time as t
+import random as r
+
+#stoarge
+
+class storage():
+    def np():
+        global n
+        n=0
+        while n < 3:
+            ran1=r.randrange(1,10)
+            ran2=r.randrange(1,10)
+            ran3=r.randrange(1,10)
+            ran4=r.randrange(1,10)
+            print(f"|----------------|")
+            print(f"|    |{ran1}|   |{ran2}|   |")
+            print(f"|                |")
+            print(f"|                |")       
+            print(f"|                |")
+            print(f"|    |{ran3}|   |{ran4}|   |")
+            print(f"|________________|")
+            t.sleep(1)
+            n=n+1
+    def cfani():
+        global y
+        y=0
+        heads=["H","E","A","D","S","T","A","I","L","S"]
+        while y < 9:
+            h1=r.choice(heads)
+            h2=r.choice(heads)
+            h3=r.choice(heads)
+            h4=r.choice(heads)
+            print(f"|-------------|")
+            print(f"|      {h1}      |")
+            print(f"|      {h2}      |")
+            print(f"|      {h3}      |")
+            print(f"|      {h4}      |")
+            print(f"|_____________|")
+            t.sleep(0.75)
+            y=y+1
+    def HORSE():
+        global z
+        z=0
+        HORSE=["JOHN","FRED","CG","ff","cg", "TGOAH", "Fish", "Mnah","nh","muj","uh?","12htmb","cat","1+1=fish"]
+        h1=r.choice(HORSE)  
+        h2=r.choice(HORSE)
+        h3=r.choice(HORSE)
+        h4=r.choice(HORSE)
+        h5=r.choice(HORSE)
+        h6=r.choice(HORSE)
+        h7=r.choice(HORSE)
+        h8=r.choice(HORSE)
+        h9=r.choice(HORSE)
+        h10=r.choice(HORSE)
+        h11=r.choice(HORSE)
+        h12=r.choice(HORSE)
+        h13=r.choice(HORSE)
+        h14=r.choice(HORSE)
+
+        print(f"|-----------------------------------------------------------------------------------------------|------------|")
+        print(f"|       JOHN      FRED                        |                                                 |   Finish   |")
+        print(f"|       COOLGUY   frederick fazbearington     |                                  _________      |    Line    |")
+        print(f"|       THE GOAT OF ALL HORSES  cute goober   |                                  |       |      |            |")
+        print(f"|       Fish      Mr.not an horse                                                |       |      |          __|")
+        print(f"|       normal horse      mr.universe humper                                     |       |      |______   |  |")
+        print(f"|       uh?       12th horse trust me br                                         |_______|      |         |  |")
+        print(f"|       cat      1+1=fish                                                                       |   _________|")
+        print(f"|----------------------------------------------------------------------|                        |            |")
+        print(f"|                                                                                               |            |")
+        print(f"|                                                                                               |            |")
+        print(f"|                                                                                               |            |")
+        print(f"|                                                                                               |            |")
+        print(f"|                                       |                        _______________________________|            |")
+        print(f"|                                       |                                      |          |                  |")
+        print(f"|                                       |                                      |          |                  |")
+        print(f"|                                       |                                      |          |                  |")
+        print(f"|          _____________________________|                                      |          |                  |")
+        print(f"|                                       |                         _____________|          |     _________    |")
+        print(f"|                                       |                                                 |                  |")
+        print(f"|                                       |                                                 |                  |")
+        print(f"|                                       |_________________|    |__________________________|                  |")
+        print(f"|                                                         |    |                                             |")
+        print(f"|                                                                                                            |")
+        print(f"|                                                                                                            |")
+        print(f"|                                                                                                            |")
+        print(f"|____________________________________________________________________________________________________________|")
+        print("ready...")
+        t.sleep(1.5)
+        print("set...")
+        t.sleep(1.5)
+        print("GOOOOOOOOOOOOOOOOOOOOOOOOOOOO!!!!!!!!!!!!!!!!!!!")
+        t.sleep(0.5)
+        while z <25:
+            h1=r.choice(HORSE)  
+            h2=r.choice(HORSE)
+            h3=r.choice(HORSE)
+            h4=r.choice(HORSE)
+            h5=r.choice(HORSE)
+            h6=r.choice(HORSE)
+            h7=r.choice(HORSE)
+            h8=r.choice(HORSE)
+            h9=r.choice(HORSE)
+            h10=r.choice(HORSE)
+            h11=r.choice(HORSE)
+            h12=r.choice(HORSE)
+            h13=r.choice(HORSE)
+            h14=r.choice(HORSE)
+            print(f"|-----------------------------------------------------------------------------------------------|------------|")
+            print(f"|                                             |                                                 |   Finish   |")
+            print(f"|       {h8}                                  |                                  _________  {h2}|    Line    |")
+            print(f"|                                             |                                  |       |      |            |")
+            print(f"|                                                                                |       |      |          __|")
+            print(f"|                                                                                |       |      |______   |  |")
+            print(f"|                                                                 {h10}          |_______|      |         |  |")
+            print(f"|                 {h7}                                                                          |   _________|")
+            print(f"|----------------------------------------------------------------------|                        |            |")
+            print(f"|                                                                                               |            |")
+            print(f"|                                                                                               |            |")
+            print(f"|   {h3}                                           {h12}                             {h14}      |            |")
+            print(f"|                                                                                               |            |")
+            print(f"|                                       |                        _______________________________|            |")
+            print(f"|                                       |                                      |          |       {h4}       |")
+            print(f"|                   {h1}                |                                      |          |                  |")
+            print(f"|                                       |                                      |   {h13}  |                  |")
+            print(f"|          _____________________________|                                      |          |                  |")
+            print(f"|                                       |      {h5}               _____________|          |     _________    |")
+            print(f"|                                       |                                                 |                  |")
+            print(f"|                                       |                                                 |                  |")
+            print(f"|                                       |_________________|    |__________________________|                  |")
+            print(f"|                {h11}                                    |{h9}|                                     {h6}    |")
+            print(f"|                                                                                                            |")
+            print(f"|                                                                                                            |")
+            print(f"|                                                                                                            |")
+            print(f"|____________________________________________________________________________________________________________|")
+            t.sleep(0.2)
+            z=z+1
+
+
+class selection():
+    #rg1: dice roll
+    def dr():
+        print("guess the right dice number to win.")
+        input("ready to play?")
+        print("great, choose an number between 1-6.")
+        choice=int(input("your choice: "))
+        dice=r.randint(1,6)
+        t.sleep(1)
+        print("the dice is rolling...")
+        t.sleep(2)
+        print("the dice landed on",dice)
+        if choice==dice:
+            print("congratulations, you guessed right!")
+        else:
+            print("sorry, better luck next time.")
+    #rg2: number guesser
+    def ng():
+        print("welcome to the random number generator")
+        print("guess the right number to win.")
+        input("ready to play?")
+        print("great, choose an number between 1-10.")
+        choice=int(input("your choice for box 1: "))
+        choice2=int(input("your choice for box 2: "))
+        choice3=int(input("your choice for box 3: "))
+        choice4=int(input("your choice for box 4: "))
+        storage.np()
+        ran1=r.randrange(1,10)
+        ran2=r.randrange(1,10)
+        ran3=r.randrange(1,10)
+        ran4=r.randrange(1,10)
+        print(f"|----------------|")
+        print(f"|    |{ran1}|   |{ran2}|   |")
+        print(f"|                |")
+        print(f"|                |")       
+        print(f"|                |")
+        print(f"|    |{ran3}|   |{ran4}|   |")
+        print(f"|________________|")
+        if (choice==ran1) and (choice2==ran2) and (choice3==ran3) and (choice4==ran4):
+            print("congratulations, you guessed right!")
+        elif (choice2==ran1) and (choice2==ran2):
+            print("you got half of them righT!")
+        else:
+            print("sorry, better luck next time.")
+    #rg3: coin flip
+    def cf():
+        print("can you guess which one heads or tails??? let find out")
+        input("ready to play?")
+        print("great, choose heads or tails")
+        choice=input("your choice: ")
+        storage.cfani()
+        coin=r.choice(["head","tail"])
+        if coin=="head":
+            print("|      H      |")
+            print("|      E      |")
+            print("|      A      |")
+            print("|      D      |")
+            print("|      S      |")
+            if (choice.lower()=="head" or choice.lower()=="heads"):
+                print("congratulations, you guessed right!")
+            else:
+                print("sorry, better luck next time.")
+        if coin=="tail":
+            print("|      T      |")
+            print("|      A      |")
+            print("|      I      |")
+            print("|      L      |")
+            print("|      S      |")
+            if (choice.lower()=="tail" or choice.lower()=="tails"):  
+                print("congratulations, you guessed right!")
+            else:
+                print("sorry, better luck next time.")
+    #rg4: horse race
+    def hr():
+        HORSE=["JOHN","FRED","CG","ff","cg", "TGOAH", "Fish", "Mnah","nh","muj","uh?","12htmb","cat","1+1=fish"]
+        h=r.choice(HORSE)
+        print("welcome to the horse race")
+        input("ready to play?")
+        print(HORSE)
+        print("these are your choices. choose any. (no need for caplization)")
+        choice=input("your choice: ")
+        storage.HORSE()
+        if choice.lower() == h:            
+            print(f"|-----------------------------------------------------------------------------------------------|------------|")
+            print(f"|                                             |                                                 |   Finish   |")
+            print(f"|                                             |                                  _________      |    Line    |")
+            print(f"|                                             |                                  |       |      |    {h}     |")
+            print(f"|                                                                                |       |      |          __|")
+            print(f"|                                                                                |       |      |______   |  |")
+            print(f"|                                                                                |_______|      |         |  |")
+            print(f"|                                                                                               |   _________|")
+            print(f"|----------------------------------------------------------------------|                        |            |")
+            print(f"|                                                                                               |            |")
+            print(f"|                                                                                               |            |")
+            print(f"|                                                                                               |            |")
+            print(f"|                                                                                               |            |")
+            print(f"|                                       |                        _______________________________|            |")
+            print(f"|                                       |                                      |          |                  |")
+            print(f"|                                       |                                      |          |                  |")
+            print(f"|                                       |                                      |          |                  |")
+            print(f"|          _____________________________|                                      |          |                  |")
+            print(f"|                                       |                         _____________|          |     _________    |")
+            print(f"|                                       |                                                 |                  |")
+            print(f"|                                       |                                                 |                  |")
+            print(f"|                                       |_________________|    |__________________________|                  |")
+            print(f"|                                                         |    |                                             |")
+            print(f"|                                                                                                            |")
+            print(f"|                                                                                                            |")
+            print(f"|                                                                                                            |")
+            print(f"|____________________________________________________________________________________________________________|")
+            print(f"congratulations, your horse won the race!")
+        else:            
+            print(f"|-----------------------------------------------------------------------------------------------|------------|")
+            print(f"|                                             |                                                 |   Finish   |")
+            print(f"|                                             |                                  _________      |    Line    |")
+            print(f"|                                             |                                  |       |      |    {h}     |")
+            print(f"|                                                                                |       |      |          __|")
+            print(f"|                                                                                |       |      |______   |  |")
+            print(f"|                                                                                |_______|      |         |  |")
+            print(f"|                                                                                               |   _________|")
+            print(f"|----------------------------------------------------------------------|                        |            |")
+            print(f"|                                                                                               |            |")
+            print(f"|                                                                                               |            |")
+            print(f"|                                                                                               |            |")
+            print(f"|                                                                                               |            |")
+            print(f"|                                       |                        _______________________________|            |")
+            print(f"|                                       |                                      |          |                  |")
+            print(f"|                                       |                                      |          |                  |")
+            print(f"|                                       |                                      |          |                  |")
+            print(f"|          _____________________________|                                      |          |                  |")
+            print(f"|                                       |                         _____________|          |     _________    |")
+            print(f"|                                       |                                                 |                  |")
+            print(f"|                                       |                                                 |                  |")
+            print(f"|                                       |_________________|    |__________________________|                  |")
+            print(f"|                                                         |    |                                             |")
+            print(f"|                                                                                                            |")
+            print(f"|                                                                                                            |")
+            print(f"|                                                                                                            |")
+            print(f"|____________________________________________________________________________________________________________|")
+            print("sorry, better luck next time.")
+
+class choices():
+    def select():
+        while True:
+            print("|welcome to the random game selection|")
+            print("|selection choices are as followed|")
+            print("|1. Dice Roll|")
+            print("|2. Number Guesser|")
+            print("|3. Coin Flip|")
+            print("|4. Horse Race|")
+            print("|exit?|")
+            RG=input("enter your choice: ")
+            if RG.lower()=="dice roll":
+                selection.dr()
+            if RG.lower()=="number guesser":
+                selection.ng()
+            if RG.lower()=="coin flip":
+                selection.cf()
+            if RG.lower()=="horse race":
+                selection.hr()
+            if RG.lower()=="exit":
+                print("goodbye!")
+                break
+choices.select()
